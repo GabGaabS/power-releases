@@ -20,7 +20,9 @@ concurrency:
 jobs:
   testflight:
     if: github.repository == 'GabGaabS/power-releases' && github.ref == 'refs/heads/main' && github.actor == 'GabGaabS' && github.event_name == 'workflow_dispatch'
-    runs-on: macos-15
+    runs-on: xcode-27
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_27.2.app/Contents/Developer
     timeout-minutes: 90
     permissions:
       contents: write # Encrypted diagnostic in an unpublished draft only.
@@ -59,8 +61,7 @@ jobs:
           [[ ! -e "$RUNNER_TEMP/power-source-key" ]]
           (
             git clone --depth=1 --branch 3.47.9 https://github.com/flutter/flutter.git "$RUNNER_TEMP/power-flutter"
-            test -d /Applications/Xcode_26.2.app/Contents/Developer
-            echo 'DEVELOPER_DIR=/Applications/Xcode_26.2.app/Contents/Developer' >> "$GITHUB_ENV"
+            test -d "$DEVELOPER_DIR"
           ) >> "$RUNNER_TEMP/power-private-build.log" 2>&1
       - name: Archive, cloud sign, verify and optionally send to Apple
         env:
