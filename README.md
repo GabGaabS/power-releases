@@ -13,9 +13,17 @@ Ton carnet de musculation, de powerlifting et de street workout en français. Pr
 
 [Ouvre l’invitation TestFlight](https://testflight.apple.com/join/AcWW8Uxm) sur ton appareil. Installe TestFlight si nécessaire, accepte l’invitation et touche **Installer**.
 
-## Utiliser Power
+## Fonctionnalités clés
 
-**[Consulter le guide complet](GUIDE.md)** · [Créer un programme](GUIDE.md#programmes) · [Faire une séance libre](GUIDE.md#faire-une-séance-libre) · [Ajouter un ami](GUIDE.md#retrouver-un-ami-et-gérer-les-invitations)
+- **[17 programmes](GUIDE.md#programmes)** à filtrer par discipline, niveau et jours disponibles. Adapte une copie ou crée ton plan avec tes propres consignes et mémos privés.
+- **[92 exercices](GUIDE.md#exercices-et-charges-de-référence)** à rechercher en français ou en anglais. Filtre par muscle principal ou secondaire et ajoute tes variantes.
+- **[Calendrier](GUIDE.md#calendrier)** à jours fixes ou au fil des séances. Déplace un entraînement ou ajoute une [séance libre](GUIDE.md#faire-une-séance-libre) sans décaler ton programme.
+- **[Carnet de séance](GUIDE.md#pendant-la-séance)** avec charges prévues, répétitions, RPE et estimation du 1RM. Vérifie les disques à mettre de chaque côté de la barre et lance ton extrait musical avant une série.
+- **[Import et export de programmes](GUIDE.md#préparer-un-programme-avec-une-ia-externe)** au format JSON. Power prépare aussi une consigne pour l’IA de ton choix. Compare les modifications avant de les appliquer.
+- **[Bilans à partager](GUIDE.md#transmettre-ton-bilan)** en résumé, en fichier ou en image pour une story. Seules les séries validées comptent.
+- **[Synchronisation facultative](GUIDE.md#synchronisation-et-changement-dappareil)** entre téléphone et tablette. Retrouve tes programmes et tes séances sur les deux appareils ou garde une copie locale.
+
+**[Consulter le guide complet de Power](GUIDE.md#sommaire)**
 
 ## Suivre tes progrès
 
@@ -25,13 +33,15 @@ Ton carnet de musculation, de powerlifting et de street workout en français. Pr
 - **Street workout** · Aux tractions et aux dips, Power distingue tes records de répétitions au poids du corps de tes meilleures charges avec lest.
 - **Musculation et bodybuilding** · Organise tes séances sur deux à cinq jours en full body, Push Pull Legs, haut/bas du corps ou split. Dans tes rapports, touche un muscle pour retrouver les exercices et les séries qui l’ont sollicité.
 
-## Programmes et coaching
+Touche un exercice dans le détail d’un muscle pour suivre [tes charges, répétitions et séries](GUIDE.md#suivre-un-exercice-dans-le-temps). Tu peux aussi consulter ta courbe de poids, calculer tes GL Points et suivre tes niveaux et trophées.
 
-Filtre les programmes par discipline, niveau et nombre de séances par semaine. Duplique celui qui te plaît, remplace un exercice ou ajoute une consigne pour la semaine. Tu peux aussi partir de zéro ou importer un programme.
+## Avec tes potes et ton coach
 
-Dans **Potes**, choisis les amis qui peuvent voir et commenter tes séances terminées. Si tu rends ton profil visible dans **Public**, tu décides des statistiques à montrer.
+[Ajoute un ami](GUIDE.md#retrouver-un-ami-et-gérer-les-invitations) avec son nom#tag. Choisis qui peut voir et commenter tes séances, échange en messagerie privée et envoie un programme à un pote.
 
-Donne à ton **coach** accès aux programmes de ton choix. Ses remarques arrivent dans vos messages. Tu peux examiner chaque changement proposé avant de l’appliquer.
+Dans **Public**, décide quelles statistiques montrer. Tu peux consulter les classements sans y participer.
+
+En [coaching](GUIDE.md#coaching-et-notifications), donne accès aux programmes de ton choix. Ton coach peut commenter une série et proposer des changements. Tu les vérifies avant de les appliquer.
 
 Les fonctions en ligne nécessitent un compte Power, accessible dès 15 ans en France.
 
