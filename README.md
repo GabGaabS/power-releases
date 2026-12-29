@@ -13,6 +13,10 @@ Ton carnet de musculation, de powerlifting et de street workout en français. Pr
 
 [Ouvre l’invitation TestFlight](https://testflight.apple.com/join/AcWW8Uxm) sur ton appareil. Installe TestFlight si nécessaire, accepte l’invitation et touche **Installer**.
 
+## Utiliser Power
+
+**[Consulter le guide complet](GUIDE.md)** · [Créer un programme](GUIDE.md#programmes) · [Faire une séance libre](GUIDE.md#faire-une-séance-libre) · [Ajouter un ami](GUIDE.md#retrouver-un-ami-et-gérer-les-invitations)
+
 ## Suivre tes progrès
 
 ![Rapports de Power avec l’évolution des records SBD, une série de tractions et les muscles travaillés pendant la séance](screenshots/power-progression-sbd-tractions-muscles.png)
