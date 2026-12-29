@@ -13,8 +13,6 @@ Ton carnet de musculation, de powerlifting et de street workout en français. Pr
 
 [Ouvre l’invitation TestFlight](https://testflight.apple.com/join/AcWW8Uxm) sur ton appareil. Installe TestFlight si nécessaire, accepte l’invitation et touche **Installer**.
 
-Tu as déjà Power ? [Sauvegarde ton carnet](#sauvegarder-ton-carnet) avant de changer de version.
-
 ## Suivre tes progrès
 
 ![Rapports de Power avec l’évolution des records SBD, une série de tractions et les muscles travaillés pendant la séance](screenshots/power-progression-sbd-tractions-muscles.png)
@@ -32,12 +30,6 @@ Dans **Potes**, choisis les amis qui peuvent voir et commenter tes séances term
 Donne à ton **coach** accès aux programmes de ton choix. Ses remarques arrivent dans vos messages. Tu peux examiner chaque changement proposé avant de l’appliquer.
 
 Les fonctions en ligne nécessitent un compte Power, accessible dès 15 ans en France.
-
-## Sauvegarder ton carnet
-
-Dans **Profil → Données locales**, choisis **Exporter mon historique local**. Sur la version 6, utilise **Profil → Exporter la base de données → Base complète**.
-
-Garde ta copie en dehors du dossier de Power. Si la mise à jour échoue, laisse l’application installée et contacte le support.
 
 ---
 
